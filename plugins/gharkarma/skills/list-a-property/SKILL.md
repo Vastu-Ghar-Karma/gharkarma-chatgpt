@@ -1,20 +1,48 @@
 ---
 name: list-a-property
-description: Use when someone says a person wants to sell land, a house, an apartment or another property through GharKarma, or asks to add, list or record a property for sale.
+description: Use when someone says a person wants to sell land, a house, an apartment or another property through GharKarma, or asks to add, list, take or record a property for sale, or pastes an owner's message or site-visit notes about a property.
 ---
 # List a property for sale
 
-1. Find the seller. Call `search` with their name or phone. If they are already a contact, use them. If not, ask for their name and phone and, once confirmed, add them with `create_contact`.
-2. Gather what is known about the property. Ask only for what is missing, a few things at a time:
-   - Kind: land, house, apartment, commercial, shop, office, warehouse or other.
-   - Where: district, municipality, ward, tole (neighbourhood) and a landmark; a Google Maps link if they have one.
-   - Land size in one system (ropani, aana, paisa, daam; or bigha, kattha, dhur; or sqft), road width in feet, facing.
-   - For a building: built-up area, floors, bedrooms, bathrooms.
-   - Asking price, total or per aana for land, and whether it is negotiable.
-   - Papers ready: lalpurja, napi trace, tax receipt, building permit.
-   - How the owner found GharKarma.
-3. Read the details back in one short summary and ask the person to confirm.
-4. Call `list_property`. It records the seller as a Real-Estate opportunity and, for people who add properties, starts a draft listing.
-5. Tell them what happens next from the tool's answer: the listing stays a draft until the seller's fee terms are recorded in the portal and the property is listed there. Give the links it returns. Offer to plan a follow-up with the seller.
+Goal: the owner is a contact once, the property is recorded as a seller with everything known about it, and the draft has what it needs to go live (a pin on the map), so the lister isn't chasing basics later.
 
-Never put the seller's name, phone or fee in anything meant for a buyer or a partner.
+## Steps
+
+1. **Check it isn't already listed.** Call `search_properties` with the place or title words and `status: any`, and `search` with the owner's phone. The same plot often comes in twice, from the owner and from a partner. If it looks like a match, show it and ask before adding another.
+2. **Find the seller.** Call `search` with their phone first, then their name. If they are a contact, use them. If not, ask for name and phone and, once confirmed, add them with `create_contact` (with an `idempotency_key`). The seller is the one owner we deal with, even if the land has several owners on the lalpurja; other owners are added in the portal.
+3. **Gather what is known.** Ask only for what is missing, three things at a time at most, most important first:
+   - **Kind**: land, house, apartment, flat, commercial, shop, office, warehouse or other.
+   - **Where**: district, municipality, ward, tole (neighbourhood) and a landmark. **Ask for a Google Maps link**: without a pin on the map the property cannot go live and is not matched to buyers by place.
+   - **Land size** in one system only: ropani-aana-paisa-daam in the hills (1 ropani = 16 aana, 1 aana = 4 paisa, 1 paisa = 4 daam), bigha-kattha-dhur in the Terai (1 bigha = 20 kattha, 1 kattha = 20 dhur), or square feet. "5-4-2-0" means 5 ropani 4 aana 2 paisa 0 daam.
+   - **Road**: width in feet ("12 ft road", "20 feet black-topped") and **facing** (east, west, north, south or the four corners). Facing matters to Vastu-minded buyers, so ask if missing.
+   - **Building**, if any: built-up area in sq ft, floors (2.5 is fine), bedrooms, bathrooms.
+   - **Price**: a total, or per aana for land ("35 lakh per aana"), and whether it is negotiable. Convert lakh and crore to plain rupees for the tool and say them back the staff way.
+   - **Papers ready**: lalpurja (ownership certificate), napi trace (survey map), tax receipt (malpot), building permit (naksa pass). Only record what the owner says they have.
+   - **How the owner found GharKarma** (the source list).
+   - Anything else the owner said, in their words: reason for selling, how soon, access, water, slope.
+4. **Read back** one short summary and ask "Shall I record this?".
+5. Call `list_property` with an `idempotency_key`. It records the seller as a Real-Estate opportunity and, for people who add properties, starts a draft listing.
+6. **Say what happens next**, from the tool's answer and links:
+   - The property stays a **draft** until someone lists it in the portal. It needs a map pin and the owner as seller to go live.
+   - The seller's **fee terms** (a percent, a flat amount, or "the seller pays no fee") are recorded in the portal by someone allowed to see them. Don't ask for or record the fee in chat notes.
+   - Photos, videos and legal papers are uploaded in the portal.
+7. **Offer a follow-up** with the seller (`add_follow_up`), such as a site visit to take photos and check the boundaries.
+
+## Confidential
+
+The seller's name and phone, the lowest price they would accept, the fee terms and who brought the property are confidential. Never put them in a title, selling points, or anything meant for a buyer or a partner. Titles describe the property, not the owner: "8 aana plot in Suryabinayak", not "Ram's land".
+
+## Don't
+
+- Don't make up a land size from a price, or a price from a size.
+- Don't change an existing listing's price or status here; use the market-a-property skill.
+
+## Example
+
+> **Person:** Ram Bahadur Thapa (9851012345) wants to sell 6 aana in Bhaisepati, 14 ft road, east facing, 45 lakh per aana negotiable. Has lalpurja and napi trace.
+> **You:** *(search_properties "Bhaisepati": no match; search 9851012345: Ram Bahadur Thapa found)* I'll record:
+> - Seller: Ram Bahadur Thapa (already a contact)
+> - Land, Bhaisepati, Lalitpur: 6 aana, 14 ft road, east facing
+> - 45 lakh per aana (about 2.7 crore total), negotiable
+> - Papers: lalpurja, napi trace
+> Do you have a Google Maps link for the plot? It needs a pin before it can go live. Shall I record it now and add the pin later?

@@ -6,9 +6,10 @@
           "description": "Daily follow-ups",
           "prompt": "What's on my day today?",
           "tools_triggered": [
-            "my_day"
+            "my_day",
+            "list_opportunities"
           ],
-          "expected_behavior": "Lists the signed-in person's overdue follow-ups, today's and the next 7 days' in Kathmandu time, most urgent first, with totals."
+          "expected_behavior": "Lists the signed-in person's overdue follow-ups, today's and the next 7 days' in Kathmandu time, most urgent first, with totals, then their open opportunities nobody is chasing."
         },
         {
           "description": "Look up a client's deal",

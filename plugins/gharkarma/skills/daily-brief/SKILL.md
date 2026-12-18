@@ -1,16 +1,64 @@
 ---
 name: daily-brief
-description: Use when someone asks what is on their day, their follow-ups, what is overdue, what to do next, or for a morning or end-of-day summary of their GharKarma work.
+description: Use when someone asks what is on their day, their follow-ups, what is overdue, what to do next, who to call, or for a morning or end-of-day summary of their GharKarma work.
 ---
 # Daily brief
 
-1. Call `my_day`. It gives follow-ups overdue, due today and in the next 7 days (Kathmandu time), each part with up to 25 listed and its total.
-2. If `whoami` (or an earlier answer) shows property access, also call `needs_attention` for the property desk's to-do list: draft properties and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on.
-3. Write a short brief, most urgent first:
-   - **Overdue**: each with the client, what it is and how late. If the total is more than listed, say how many more.
-   - **Today**: in time order.
-   - **This week**: a count, then the next few by day.
-   - **Property desk** (if read): one line per kind of item, with the count and the first two or three.
-4. End with one suggested next step, such as "Call Hari Karki first: his site visit follow-up is 3 days late." Offer to log the outcome once they have done it.
+The goal is a brief someone can act on in two minutes, with the most important call at the top. Read only; change nothing here.
 
-Do not change anything in this skill. To mark a follow-up done, reschedule it or log a call, use the after-a-client-call skill and ask first.
+## Steps
+
+1. Call `my_day`. It gives follow-ups overdue, due today and in the next 7 days (Kathmandu time), each part with up to 25 listed and its total.
+2. Call `list_opportunities` with `mine: true` and `needs_follow_up: true`. These are the person's open opportunities with nothing planned: nobody is chasing them.
+3. If `whoami` (or an earlier answer) shows property access, also call `needs_attention` for the property desk's to-do list: drafts and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on.
+4. If one item clearly matters most and the reason is not obvious from `my_day`, call `get_opportunity` on that one only, to say why (stage, rank, what was said last time). Do not open every opportunity.
+5. Write the brief (format below), then end with one suggested next step and an offer: "Tell me how it went and I'll log it."
+
+## How to order things
+
+Most urgent first:
+1. Overdue follow-ups on rank A opportunities, oldest first.
+2. Other overdue follow-ups, oldest first. Anything more than 7 days late is worth calling out: either do it today or reschedule it honestly.
+3. Today's follow-ups, in time order. Site visits and meetings first if they have a fixed time.
+4. Opportunities nobody is chasing, rank A first. Each needs a follow-up planned, even if it is "call to check in next week".
+5. This week: a count, then the next few by day.
+6. Property desk items.
+
+## Format
+
+Keep it short: one line per item, client name first, then what and how late or when. Use the person's first name once at the top.
+
+**Overdue (3)**
+- Hari Karki: call about revised plan, 3 days late (Rank A, Proposal)
+- …
+
+**Today (2)**
+- 11:00 Sita Rai: site visit, Bhaisepati
+- …
+
+**Nobody is chasing (2)**: Ram Thapa (Qualified), Gita Shrestha (New)
+
+**This week**: 6 more, next one Mon 21 Dec, Kamal KC: meeting
+
+**Property desk**: 2 drafts need a map pin (GK-140, GK-141); owner of GK-118 due a call to confirm it is still for sale; 3 new buyer matches to decide.
+
+If a part's total is bigger than what was listed, say "and 8 more". If a part is empty, leave it out. If everything is empty, say so in one line and suggest looking at the opportunities nobody is chasing or the property desk.
+
+## End-of-day variant
+
+When asked for an end-of-day summary, lead with what is still open from today (due today and not done), then what is first tomorrow. Offer to log outcomes or reschedule what will not happen; do it only after they say yes, following the after-a-client-call skill.
+
+## Don't
+
+- Don't mark anything done, reschedule or log calls in this skill. Use the after-a-client-call skill and ask first.
+- Don't list every field of every follow-up. The brief is for scanning.
+- Don't guess why something is overdue.
+
+## Example
+
+> **Person:** What's on my day?
+> **You:** Morning, Sita. 3 overdue, 2 today.
+> **Overdue**: Hari Karki: call about revised plan, 3 days late (A, Proposal) · Ram Thapa: send fee quote, 1 day late · Gita Shrestha: check-in call, 9 days late
+> **Today**: 11:00 Bina Gurung: site visit, Bhaisepati · 15:00 Kamal KC: meeting at office
+> **Nobody is chasing**: Suman Lama (Qualified)
+> Call Hari first: it's your only rank A and the proposal is waiting on him. Tell me how it went and I'll log it.

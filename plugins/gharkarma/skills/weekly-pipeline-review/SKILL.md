@@ -1,0 +1,38 @@
+---
+name: weekly-pipeline-review
+description: Use when someone asks how sales are going, for weekly numbers, a pipeline review, why deals are being lost, which deals are stuck or not being chased, or for a summary to discuss in a team meeting.
+---
+# Weekly pipeline review
+
+Goal: a short, honest picture of the pipeline that ends in a few specific actions. Read only; change nothing unless the person asks afterwards.
+
+## Steps
+
+1. **Numbers.** Call `weekly_numbers` (4 weeks by default, up to 12; weeks run Sunday to Saturday, Kathmandu time). It gives per week: new opportunities, reached Qualified, proposals sent, won and lost with reasons. Won amounts appear only for people who see deal values; don't mention amounts otherwise.
+2. **Nobody chasing.** Call `list_opportunities` with `needs_follow_up: true` (add `mine: true` if they asked about their own). These are open, not on hold, with nothing planned today or later.
+3. **Hot deals.** Call `list_opportunities` with `rank: "A"`. For the few that matter most, `get_opportunity` shows the last activity and next follow-up.
+4. **Stuck at a stage**, if asked: `list_opportunities` with `stage: "Proposal"` (or another stage name), newest activity first; the ones at the bottom have gone quiet longest.
+5. Write the review (format below).
+
+## How to read the numbers
+
+- **Conversion**: of new opportunities, how many reach Qualified, then Proposal, then Won. A drop at one step is the thing to talk about.
+- **This week vs. the average** of the earlier weeks, not just vs. last week; weeks are small and noisy, so say "about the same" when the difference is one or two.
+- **Loss reasons**: name the top one or two with counts. "No response" growing usually means follow-ups are slipping; "Budget" means qualification is happening late.
+- Don't over-read: with fewer than ten opportunities a week, talk about patterns over the whole period, not single weeks.
+
+## Format
+
+**Last 4 weeks**: 23 new, 11 qualified, 6 proposals, 2 won, 5 lost
+**This week**: 7 new (above the 5 average), 1 proposal, 0 won
+**Why we lose**: No response (3), Budget (2)
+**Nobody is chasing (4)**: Ram Thapa (Qualified, A), Gita Shrestha (Proposal), …
+**Hot deals**: Hari Karki (Proposal, follow-up Tue), …
+
+Then two or three suggested actions, each specific: "Plan follow-ups for the 4 nobody is chasing, starting with Ram Thapa (rank A)". Offer to plan those follow-ups; do it only after they say yes, using the after-a-client-call skill.
+
+## Don't
+
+- Don't compute percentages from tiny numbers ("100% win rate" from 1 of 1).
+- Don't blame people; the review is about deals, not staff.
+- Don't change ranks, stages or follow-ups in this skill without being asked.
