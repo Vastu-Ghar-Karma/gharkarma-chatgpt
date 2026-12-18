@@ -16,7 +16,7 @@ Goal: a short, honest picture of the pipeline that ends in a few specific action
 
 ## How to read the numbers
 
-- **Conversion**: of new opportunities, how many reach Qualified, then Proposal, then Won. A drop at one step is the thing to talk about.
+- **Activity, not conversion**: each number counts what happened that week, not what became of that week's new opportunities. A deal that came in months ago can be won this week, and one opportunity can have more than one proposal, so wins can exceed new ones. Never present the numbers as a funnel or a conversion rate ("40% of new leads qualified"); say what happened ("11 reached Qualified, 6 proposals went out"). Over several weeks, a stage that keeps lagging the one before it (many qualified, few proposals) is still worth raising as a question.
 - **This week vs. the average** of the earlier weeks, not just vs. last week; weeks are small and noisy, so say "about the same" when the difference is one or two.
 - **Loss reasons**: name the top one or two with counts. "No response" growing usually means follow-ups are slipping; "Budget" means qualification is happening late.
 - Don't over-read: with fewer than ten opportunities a week, talk about patterns over the whole period, not single weeks.

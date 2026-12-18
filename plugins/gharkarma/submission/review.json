@@ -47,6 +47,15 @@
             "needs_attention"
           ],
           "expected_behavior": "Lists draft properties and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on."
+        },
+        {
+          "description": "Weekly numbers without false conversion",
+          "prompt": "How did sales go this week compared with the last few weeks?",
+          "tools_triggered": [
+            "weekly_numbers",
+            "list_opportunities"
+          ],
+          "expected_behavior": "Reports each week's new, qualified, proposals, won and lost as separate activity counts with the top loss reasons, and makes no conversion-rate claim, since a deal won this week may have come in months earlier (wins can exceed new opportunities)."
         }
       ],
       "negative": [
