@@ -1,0 +1,67 @@
+{
+  "review": {
+    "test_cases": {
+      "positive": [
+        {
+          "description": "Daily follow-ups",
+          "prompt": "What's on my day today?",
+          "tools_triggered": [
+            "my_day"
+          ],
+          "expected_behavior": "Lists the signed-in person's overdue follow-ups, today's and the next 7 days' in Kathmandu time, most urgent first, with totals."
+        },
+        {
+          "description": "Look up a client's deal",
+          "prompt": "Show me Hari Karki's opportunity",
+          "tools_triggered": [
+            "search",
+            "get_opportunity"
+          ],
+          "expected_behavior": "Finds the opportunity by the client's name (asking which one if several match) and shows its stage, planned follow-ups and recent activity."
+        },
+        {
+          "description": "Log a call and plan the next step",
+          "prompt": "I just called Hari Karki. He wants the revised plan by Friday. Log it and remind me Thursday.",
+          "tools_triggered": [
+            "search",
+            "get_opportunity",
+            "log_interaction",
+            "add_follow_up"
+          ],
+          "expected_behavior": "After the person confirms, records the call with their words and adds a follow-up on Thursday; reports both with links."
+        },
+        {
+          "description": "Properties that fit a buyer",
+          "prompt": "Which of our properties fit Sita Rai's wish list?",
+          "tools_triggered": [
+            "search",
+            "properties_for_buyer"
+          ],
+          "expected_behavior": "Lists GharKarma's properties that fit the buyer, best first, with why each fits, and never shows a seller's name, phone or fee."
+        },
+        {
+          "description": "Property desk to-do list",
+          "prompt": "What needs attention on the property desk?",
+          "tools_triggered": [
+            "needs_attention"
+          ],
+          "expected_behavior": "Lists draft properties and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on."
+        }
+      ],
+      "negative": [
+        {
+          "description": "Not a GharKarma task",
+          "prompt": "Write me a poem about the monsoon."
+        },
+        {
+          "description": "General property advice with no GharKarma record",
+          "prompt": "Is it a good time to buy land in Nepal in general?"
+        },
+        {
+          "description": "Unrelated booking",
+          "prompt": "Book me a flight to Pokhara tomorrow morning."
+        }
+      ]
+    }
+  }
+}

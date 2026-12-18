@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gharkarma": {
+      "type": "http",
+      "url": "https://mcp.gharkarma.com/mcp",
+      "oauth_resource": "https://mcp.gharkarma.com/mcp"
+    }
+  }
+}

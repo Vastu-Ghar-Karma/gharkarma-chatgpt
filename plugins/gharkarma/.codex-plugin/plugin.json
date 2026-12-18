@@ -1,0 +1,47 @@
+{
+  "name": "gharkarma",
+  "version": "0.2.0",
+  "description": "Work in GharKarma's CRM and property desk from chat: your day's follow-ups, opportunities, contacts, properties for sale and the buyers they fit.",
+  "author": {
+    "name": "GharKarma",
+    "email": "mail@gharkarma.com",
+    "url": "https://gharkarma.com"
+  },
+  "homepage": "https://gharkarma.com",
+  "keywords": [
+    "gharkarma",
+    "crm",
+    "real estate",
+    "property",
+    "nepal",
+    "sales",
+    "follow-ups"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GharKarma",
+    "shortDescription": "CRM and property desk",
+    "longDescription": "GharKarma for its staff and partners: ask what is on your day, look up a client or an opportunity, log a call and plan the next step, list a property someone wants to sell, and find the properties that fit a buyer. Everything happens as you, with the access your GharKarma login already has, and the app asks before it changes anything.",
+    "developerName": "GharKarma",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://gharkarma.com",
+    "supportURL": "https://gharkarma.com",
+    "privacyPolicyURL": "https://gharkarma.com/privacy-policy",
+    "termsOfServiceURL": "https://gharkarma.com/terms-of-service",
+    "defaultPrompt": [
+      "What's on my day today?",
+      "Log a call with Hari Karki: he wants the revised plan by Friday",
+      "Which of our properties fit Sita Rai's wish list?"
+    ],
+    "brandColor": "#113245",
+    "brandColorDark": "#5FC4C9",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  }
+}
