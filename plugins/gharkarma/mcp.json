@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "gharkarma": {
+      "type": "streamable-http",
+      "url": "https://mcp.gharkarma.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.gharkarma.com/oauth/authorize",
+            "tokenUrl": "https://mcp.gharkarma.com/oauth/token",
+            "resource": "https://mcp.gharkarma.com/mcp",
+            "baseScopes": ["read", "offline_access"],
+            "defaultScopes": ["read", "write", "offline_access"],
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}
