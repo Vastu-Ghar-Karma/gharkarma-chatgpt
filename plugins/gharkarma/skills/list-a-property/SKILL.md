@@ -12,7 +12,11 @@ Goal: the owner is a contact once, the property is recorded as a seller with eve
 2. **Find the seller.** Call `search` with their phone first, then their name. If they are a contact, use them. If not, ask for name and phone and, once confirmed, add them with `create_contact` (with an `idempotency_key`). The seller is the one owner we deal with, even if the land has several owners on the lalpurja; other owners are added in the portal.
 3. **Gather what is known.** Ask only for what is missing, three things at a time at most, most important first:
    - **Kind**: land, house, apartment, flat, commercial, shop, office, warehouse or other.
-   - **Where**: district, municipality, ward, tole (neighbourhood) and a landmark. **Ask for a Google Maps link**: without a pin on the map the property cannot go live and is not matched to buyers by place.
+   - **Where**: district, municipality, ward, tole (neighbourhood) and a landmark. **Get the exact spot**: without a pin on the map the property cannot go live and is not matched to buyers by place. Any of these works, passed as `map_link` or as `latitude` and `longitude`:
+     - The link from Google Maps' Share button, short (maps.app.goo.gl) or long. On site: open Google Maps, tap the blue dot, Share, paste.
+     - Coordinates: in Google Maps, press and hold the plot; they show at the top, such as 27.6712, 85.3241.
+     - An Apple Maps link or a location pin the person shared.
+     Never work out coordinates from a tole or landmark name: that gives the middle of the area, not the plot, and a wrong pin is worse than none. If the person has nothing yet, record the property without a pin and say it needs one before it can go live.
    - **Land size** in one system only: ropani-aana-paisa-daam in the hills (1 ropani = 16 aana, 1 aana = 4 paisa, 1 paisa = 4 daam), bigha-kattha-dhur in the Terai (1 bigha = 20 kattha, 1 kattha = 20 dhur), or square feet. "5-4-2-0" means 5 ropani 4 aana 2 paisa 0 daam.
    - **Road**: width in feet ("12 ft road", "20 feet black-topped") and **facing** (east, west, north, south or the four corners). Facing matters to Vastu-minded buyers, so ask if missing.
    - **Building**, if any: built-up area in sq ft, floors (2.5 is fine), bedrooms, bathrooms.
@@ -45,4 +49,4 @@ The seller's name and phone, the lowest price they would accept, the fee terms a
 > - Land, Bhaisepati, Lalitpur: 6 aana, 14 ft road, east facing
 > - 45 lakh per aana (about 2.7 crore total), negotiable
 > - Papers: lalpurja, napi trace
-> Do you have a Google Maps link for the plot? It needs a pin before it can go live. Shall I record it now and add the pin later?
+> Do you have the plot's location? A Google Maps share link or the coordinates both work. It needs a pin before it can go live. Shall I record it now and add the pin later?

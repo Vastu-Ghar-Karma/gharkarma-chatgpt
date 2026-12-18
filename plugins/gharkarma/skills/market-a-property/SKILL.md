@@ -16,8 +16,9 @@ Goal: a live property reaches the right buyers and partner agents, its price is 
    - Price: a total, or per aana for land.
    - Status: available, reserved, under_offer (one buyer at a time) or off_market. Sold is recorded in the portal with the sale, never here. If the owner withdrew or sold it elsewhere, say the seller should be closed as lost with that reason in the portal, which also stops it matching buyers; off_market alone is for a pause.
    - Selling points and Vastu notes replace what is there; read the current ones with `get_property` first and offer an edited version.
-6. **Owner confirmation.** After the owner says on a call that it is still for sale, record it with `update_property` and `owner_confirmed: true`. Viewings need a confirmation in the last 30 days; `needs_attention` lists properties whose owner is due a call.
-7. **Partner agents.** `find_agents_nearby` lists active partner agents nearest the property's pin (or a Google Maps link), with what they deal in and their phone. `share_property_with_partners` lets named partners see it in their portal, or stops sharing with some; partners not named keep what they had. Who brought the property stays hidden unless the person asks to show it (`show_source`). Confirm the list of names before sharing.
+6. **Pin it.** A property with no pin can't go live or be matched by place. When the person has the spot, pin it with `update_property` and a `map_link` (Google Maps share links, short or long, and Apple Maps links work) or `latitude` and `longitude`. Never guess coordinates from a place name.
+7. **Owner confirmation.** After the owner says on a call that it is still for sale, record it with `update_property` and `owner_confirmed: true`. Viewings need a confirmation in the last 30 days; `needs_attention` lists properties whose owner is due a call.
+8. **Partner agents.** `find_agents_nearby` lists active partner agents nearest the property's pin (or a map link, or a latitude and longitude), with what they deal in and their phone. `share_property_with_partners` lets named partners see it in their portal, or stops sharing with some; partners not named keep what they had. Who brought the property stays hidden unless the person asks to show it (`show_source`). Confirm the list of names before sharing.
 
 ## Pricing talk
 
