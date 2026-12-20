@@ -1,10 +1,10 @@
-# GharKarma for ChatGPT
+# GharKarma for ChatGPT and Claude
 
-The GharKarma plugin for ChatGPT: your day's follow-ups, clients and
-opportunities, properties for sale and the buyers they fit, from a chat. It
-signs in with your GharKarma login and can do only what that login allows.
+The GharKarma plugin: your day's follow-ups, clients and opportunities,
+properties for sale and the buyers they fit, from a chat in ChatGPT or Claude.
+It signs in with your GharKarma login and can do only what that login allows.
 
-## Install
+## Install in ChatGPT
 
 1. In ChatGPT, open **Plugins**, then **Add › Add a marketplace**.
 2. Enter `Vastu-Ghar-Karma/gharkarma-chatgpt`.
@@ -12,6 +12,23 @@ signs in with your GharKarma login and can do only what that login allows.
 4. A GharKarma page opens: sign in, choose "Read only" or "Read and make
    changes", and press **Connect**.
 5. Ask something like "What's on my day today?"
+
+## Install in Claude
+
+In claude.ai or the Claude desktop app (chat and Cowork):
+
+1. Open **Plugins** (or **Customize › Plugins**), then **Add › Add marketplace**.
+2. Enter `Vastu-Ghar-Karma/gharkarma-chatgpt`.
+3. Find **GharKarma** and press **Add**.
+4. On the plugin's page, under **Connectors**, connect **gharkarma**. A
+   GharKarma page opens: sign in, choose the access, and press **Connect**.
+5. Ask something like "What's on my day today?"
+
+In Claude Code:
+
+```
+/plugin install gharkarma --marketplace Vastu-Ghar-Karma/gharkarma-chatgpt
+```
 
 Disconnect any time from Profile › Connected apps in the GharKarma portal.
 

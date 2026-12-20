@@ -1,8 +1,8 @@
-# GharKarma plugin for ChatGPT
+# GharKarma plugin for ChatGPT and Claude
 
-One folder that ChatGPT installs as the GharKarma plugin: the connection to
+One folder that ChatGPT and Claude both install as the GharKarma plugin: the connection to
 GharKarma's MCP server (`.mcp.json`, `https://mcp.gharkarma.com/mcp`, signed in
-with OAuth: ChatGPT's client metadata document, no keys) and the skills that
+with OAuth: each app's client metadata document, no keys) and the skills that
 show the model how GharKarma's tools are used together (`skills/`). The server
 and its tools are `crm-service/internal/mcp`; see `crm-service/README.md`, "AI
 apps (ChatGPT and Claude)".
@@ -10,15 +10,20 @@ apps (ChatGPT and Claude)".
 | File | What it is |
 | --- | --- |
 | `.codex-plugin/plugin.json` | The manifest ChatGPT and Codex read: name, version, listing text, links, logos, and where the server and skills are. |
-| `.mcp.json` | The MCP server; ChatGPT finds how to sign in from the server itself (OAuth discovery). |
+| `.claude-plugin/plugin.json` | The manifest Claude reads (claude.ai, the desktop app, Cowork and Claude Code): name, version, description and directory links. Skills and `.mcp.json` load from their default places. |
+| `.mcp.json` | The MCP server, read by both apps; each finds how to sign in from the server itself (OAuth discovery). |
 | `submission/review.json` | The 5 positive and 3 negative test cases for a directory review. |
 | `skills/*/SKILL.md` | Workflows: getting started (with how GharKarma works), daily brief, new enquiry, after a client call, weekly pipeline review, list a property, market a property, find a home for a buyer. Between them they use every tool. |
 | `assets/` | Logo (light and dark) and the composer icon, made from `admin-portal/public/gk-logo*.webp`. |
 
-`.agents/plugins/marketplace.json` at the repository root lists this plugin, so
-the repository is a plugin marketplace.
+`.agents/plugins/marketplace.json` (ChatGPT and Codex) and `.claude-plugin/marketplace.json`
+(Claude) at the repository root list this plugin, so the repository is a plugin
+marketplace for both. Check the Claude side with `claude plugin validate .` here and
+`claude plugin validate .claude-plugin/marketplace.json` at the root.
 
 ## Installing it
+
+ChatGPT:
 
 - **A ChatGPT Business or Enterprise workspace (no review):** a workspace admin
   opens Admin › Plugins › Add › Import marketplace, picks this GitHub
@@ -34,8 +39,19 @@ the repository is a plugin marketplace.
   video, a test login without two-step sign-in, and the domain challenge at
   `https://mcp.gharkarma.com/.well-known/openai-apps-challenge`.
 
+Claude:
+
+- **claude.ai or the Claude desktop app (chat and Cowork):** Plugins ›
+  Add › Add marketplace, enter `Vastu-Ghar-Karma/gharkarma-chatgpt`, add
+  GharKarma, then connect its GharKarma connector and sign in. On Team and
+  Enterprise plans an Owner may need to allow added marketplaces.
+- **Claude Code:** `/plugin install gharkarma --marketplace Vastu-Ghar-Karma/gharkarma-chatgpt`.
+- **Anthropic's plugin directory:** submit at claude.ai/directory/manage. It
+  needs a `license` in `plugin.json` or a LICENSE file (`claude plugin validate`
+  reports it), and goes through Anthropic's review.
+
 ## Changing it
 
 Tools change on the server and ChatGPT picks them up by itself. A change to
 anything in this folder (text, skills, logos) needs `version` in `.codex-plugin/plugin.json`
-raised; a directory listing then needs a new upload and review. Keep the copy in the public `Vastu-Ghar-Karma/gharkarma-chatgpt` repository, which staff add as a marketplace, the same as this folder.
+and `.claude-plugin/plugin.json` raised, kept equal; a directory listing then needs a new upload and review. Keep the copy in the public `Vastu-Ghar-Karma/gharkarma-chatgpt` repository, which staff add as a marketplace, the same as this folder.

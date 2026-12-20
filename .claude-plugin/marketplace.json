@@ -1,0 +1,17 @@
+{
+  "name": "gharkarma",
+  "description": "GharKarma's plugin for its staff and partners: the CRM and property desk in Claude.",
+  "owner": {
+    "name": "GharKarma",
+    "email": "mail@gharkarma.com",
+    "url": "https://gharkarma.com"
+  },
+  "plugins": [
+    {
+      "name": "gharkarma",
+      "source": "./plugins/gharkarma",
+      "description": "Work in GharKarma's CRM and property desk from chat: your day's follow-ups, opportunities, contacts, properties for sale and the buyers they fit.",
+      "category": "Business & Operations"
+    }
+  ]
+}
