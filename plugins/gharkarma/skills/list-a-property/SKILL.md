@@ -27,7 +27,7 @@ Goal: the owner is a contact once, the property is recorded as a seller with eve
 4. **Read back** one short summary and ask "Shall I record this?".
 5. Call `list_property` with an `idempotency_key`. It records the seller as a Real-Estate opportunity and, for people who add properties, starts a draft listing.
 6. **Say what happens next**, from the tool's answer and links:
-   - The property stays a **draft** until someone lists it in the portal. It needs a map pin and the owner as seller to go live.
+   - The property stays a **draft** until it is listed. Once it has a map pin, offer to list it now: `update_property` with `status: available`, after the person confirms. Then it shows to buyers and on the public link.
    - The seller's **fee terms** (a percent, a flat amount, or "the seller pays no fee") are recorded in the portal by someone allowed to see them. Don't ask for or record the fee in chat notes.
    - Photos, videos and legal papers are uploaded in the portal.
 7. **Offer a follow-up** with the seller (`add_follow_up`), such as a site visit to take photos and check the boundaries.

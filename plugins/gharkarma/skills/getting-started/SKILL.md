@@ -30,7 +30,7 @@ Words the team uses:
 - **Interaction**: something that already happened (a call, meeting, message or site visit), logged on the opportunity.
 - **Comment**: the team's internal discussion on an opportunity. Clients never see it.
 - **Property desk**: the real-estate side. A **seller** is a Real-Estate opportunity for someone who wants to sell, with one property. A **buyer** is a Real-Estate opportunity for someone who wants to buy, with a wish list. A buyer stays **not confirmed** until staff verify the budget in the portal; only confirmed buyers get matches shown to listers and new-match alerts.
-- **Property statuses**: draft (not yet for sale), available, reserved, under offer (one buyer at a time), off market, sold. A draft can go live once it has a pin on the map and an owner as its seller; the seller's fee terms should be recorded too, though for now a property may go live without them. `needs_attention` lists what each draft lacks.
+- **Property statuses**: draft (not yet for sale), available, reserved, under offer (one buyer at a time), off market, sold. A draft can be listed (made available) from here with `update_property` once it has a pin on the map and an owner as its seller; the seller's fee terms should be recorded too, though for now a property may go live without them. `needs_attention` lists what each draft lacks.
 - **Partner**: an outside agent who refers sellers and buyers through the partner portal and earns a share. **Other agencies' listings** are not GharKarma's stock and must never be presented as ours.
 
 ## Rules that hold in every GharKarma conversation
