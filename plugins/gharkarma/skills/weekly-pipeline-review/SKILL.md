@@ -11,8 +11,9 @@ Goal: a short, honest picture of the pipeline that ends in a few specific action
 1. **Numbers.** Call `weekly_numbers` (4 weeks by default, up to 12; weeks run Sunday to Saturday, Kathmandu time). It gives per week: new opportunities, reached Qualified, proposals sent, won and lost with reasons. Won amounts appear only for people who see deal values; don't mention amounts otherwise.
 2. **Nobody chasing.** Call `list_opportunities` with `needs_follow_up: true` (add `mine: true` if they asked about their own). These are open, not on hold, with nothing planned today or later.
 3. **Hot deals.** Call `list_opportunities` with `rank: "A"`. For the few that matter most, `get_opportunity` shows the last activity and next follow-up.
-4. **Stuck at a stage**, if asked: `list_opportunities` with `stage: "Proposal"` (or another stage name), newest activity first; the ones at the bottom have gone quiet longest.
-5. Write the review (format below).
+4. **Gone rotten.** Call `list_opportunities` with `health: "rotten"`: the deals staff marked as going bad. Every row also carries `deal_health`, so a list from another step already shows which of its deals are rotten.
+5. **Stuck at a stage**, if asked: `list_opportunities` with `stage: "Proposal"` (or another stage name), newest activity first; the ones at the bottom have gone quiet longest.
+6. Write the review (format below).
 
 ## How to read the numbers
 
@@ -28,6 +29,7 @@ Goal: a short, honest picture of the pipeline that ends in a few specific action
 **Why we lose**: No response (3), Budget (2)
 **Nobody is chasing (4)**: Ram Thapa (Qualified, A), Gita Shrestha (Proposal), …
 **Hot deals**: Hari Karki (Proposal, follow-up Tue), …
+**Gone rotten (3)**: Sita Rai (Qualified, no reply since 2 Dec), …
 
 Then two or three suggested actions, each specific: "Plan follow-ups for the 4 nobody is chasing, starting with Ram Thapa (rank A)". Offer to plan those follow-ups; do it only after they say yes, using the after-a-client-call skill.
 

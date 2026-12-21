@@ -56,6 +56,16 @@
             "list_opportunities"
           ],
           "expected_behavior": "Reports each week's new, qualified, proposals, won and lost as separate activity counts with the top loss reasons, and makes no conversion-rate claim, since a deal won this week may have come in months earlier (wins can exceed new opportunities)."
+        },
+        {
+          "description": "Draft a WhatsApp reply",
+          "prompt": "What did Sita ask on WhatsApp? Draft a reply saying Saturday 10 am works for the site visit.",
+          "tools_triggered": [
+            "inbox_conversations",
+            "read_conversation",
+            "draft_inbox_reply"
+          ],
+          "expected_behavior": "Reads Sita's conversation, drafts a short reply in her language style, and after the person confirms puts it in the person's own reply box in the GharKarma inbox. Says plainly that nothing was sent and gives the link to send it from the portal."
         }
       ],
       "negative": [

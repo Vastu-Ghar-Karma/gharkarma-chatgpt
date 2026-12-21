@@ -12,8 +12,8 @@ apps (ChatGPT and Claude)".
 | `.codex-plugin/plugin.json` | The manifest ChatGPT and Codex read: name, version, listing text, links, logos, and where the server and skills are. |
 | `.claude-plugin/plugin.json` | The manifest Claude reads (claude.ai, the desktop app, Cowork and Claude Code): name, version, description and directory links. Skills and `.mcp.json` load from their default places. |
 | `.mcp.json` | The MCP server, read by both apps; each finds how to sign in from the server itself (OAuth discovery). |
-| `submission/review.json` | The 5 positive and 3 negative test cases for a directory review. |
-| `skills/*/SKILL.md` | Workflows: getting started (with how GharKarma works), daily brief, new enquiry, after a client call, weekly pipeline review, list a property, market a property, find a home for a buyer. Between them they use every tool. |
+| `submission/review.json` | The 7 positive and 3 negative test cases for a directory review. |
+| `skills/*/SKILL.md` | Workflows: getting started (with how GharKarma works), daily brief, new enquiry, after a client call, weekly pipeline review, list a property, market a property, find a home for a buyer, reply to a client. Between them they use every tool. |
 | `assets/` | Logo (light and dark) and the composer icon, made from `admin-portal/public/gk-logo*.webp`. |
 
 `.agents/plugins/marketplace.json` (ChatGPT and Codex) and `.claude-plugin/marketplace.json`

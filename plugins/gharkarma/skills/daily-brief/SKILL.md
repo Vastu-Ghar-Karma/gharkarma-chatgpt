@@ -11,8 +11,9 @@ The goal is a brief someone can act on in two minutes, with the most important c
 1. Call `my_day`. It gives follow-ups overdue, due today and in the next 7 days (Kathmandu time), each part with up to 25 listed and its total.
 2. Call `list_opportunities` with `mine: true` and `needs_follow_up: true`. These are the person's open opportunities with nothing planned: nobody is chasing them.
 3. If `whoami` (or an earlier answer) shows property access, also call `needs_attention` for the property desk's to-do list: drafts and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on.
-4. If one item clearly matters most and the reason is not obvious from `my_day`, call `get_opportunity` on that one only, to say why (stage, rank, what was said last time). Do not open every opportunity.
-5. Write the brief (format below), then end with one suggested next step and an offer: "Tell me how it went and I'll log it."
+4. If `inbox_conversations` is available, call it (their own conversations) for clients waiting on a reply: conversations whose last activity is recent and that the person is handling. Name them; do not read every one.
+5. If one item clearly matters most and the reason is not obvious from `my_day`, call `get_opportunity` on that one only, to say why (stage, rank, what was said last time). Do not open every opportunity.
+6. Write the brief (format below), then end with one suggested next step and an offer: "Tell me how it went and I'll log it."
 
 ## How to order things
 
@@ -22,7 +23,8 @@ Most urgent first:
 3. Today's follow-ups, in time order. Site visits and meetings first if they have a fixed time.
 4. Opportunities nobody is chasing, rank A first. Each needs a follow-up planned, even if it is "call to check in next week".
 5. This week: a count, then the next few by day.
-6. Property desk items.
+6. Inbox conversations waiting on the person, newest first.
+7. Property desk items.
 
 ## Format
 
