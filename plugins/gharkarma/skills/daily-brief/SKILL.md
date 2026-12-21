@@ -8,7 +8,7 @@ The goal is a brief someone can act on in two minutes, with the most important c
 
 ## Steps
 
-1. Call `my_day`. It gives follow-ups overdue, due today and in the next 7 days (Kathmandu time), each part with up to 25 listed and its total.
+1. Call `my_day`. It gives follow-ups overdue, due today and in the next 7 days (Kathmandu time), each part with up to 25 listed and its total, and the person's Planner tasks under `tasks`, grouped the same way.
 2. Call `list_opportunities` with `mine: true` and `needs_follow_up: true`. These are the person's open opportunities with nothing planned: nobody is chasing them.
 3. If `whoami` (or an earlier answer) shows property access, also call `needs_attention` for the property desk's to-do list: drafts and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on.
 4. If `inbox_conversations` is available, call it (their own conversations) for clients waiting on a reply: conversations whose last activity is recent and that the person is handling. Name them; do not read every one.
@@ -19,8 +19,8 @@ The goal is a brief someone can act on in two minutes, with the most important c
 
 Most urgent first:
 1. Overdue follow-ups on rank A opportunities, oldest first.
-2. Other overdue follow-ups, oldest first. Anything more than 7 days late is worth calling out: either do it today or reschedule it honestly.
-3. Today's follow-ups, in time order. Site visits and meetings first if they have a fixed time.
+2. Other overdue follow-ups and tasks, oldest first. Anything more than 7 days late is worth calling out: either do it today or reschedule it honestly.
+3. Today's follow-ups and tasks, in time order. Site visits and meetings first if they have a fixed time. Urgent tasks with no time after them.
 4. Opportunities nobody is chasing, rank A first. Each needs a follow-up planned, even if it is "call to check in next week".
 5. This week: a count, then the next few by day.
 6. Inbox conversations waiting on the person, newest first.
@@ -52,7 +52,7 @@ When asked for an end-of-day summary, lead with what is still open from today (d
 
 ## Don't
 
-- Don't mark anything done, reschedule or log calls in this skill. Use the after-a-client-call skill and ask first.
+- Don't mark anything done, reschedule or log calls in this skill. Use the after-a-client-call skill for follow-ups and the plan-my-day skill for tasks, and ask first.
 - Don't list every field of every follow-up. The brief is for scanning.
 - Don't guess why something is overdue.
 

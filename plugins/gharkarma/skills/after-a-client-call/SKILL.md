@@ -13,7 +13,7 @@ Goal: what happened is on record in the person's words, the planned follow-up it
 3. **Propose** everything you will record in one short list and ask "Shall I save this?":
    - **The interaction** (`log_interaction`): kind (call, meeting, message, site_visit or other), a one-line summary, the details in their words, and when if not just now.
    - **The follow-up it answers** (`complete_follow_up`): mark it done with the outcome. If it will not happen at all, cancel it. If it is still to do but later, reschedule it instead (`reschedule_follow_up`).
-   - **The next step** (`add_follow_up`): what and when. If the person did not say when, suggest a date from what was said ("he'll decide after Tihar" → the first working day after Tihar) and ask. Never leave an open opportunity without a next step unless the person says so.
+   - **The next step** (`add_follow_up`): what and when. If the person did not say when, suggest a date from what was said ("he'll decide after Tihar" → the first working day after Tihar) and ask. Never leave an open opportunity without a next step unless the person says so. If a colleague will do it ("Pritisha will call him back"), pass their name as `for`; they are notified. The follow-up shows in the doer's Planner.
    - **A stage change**, only if what happened moved the deal (see below). Never move a stage the person did not mention without asking.
    - **Other changes** the call revealed: rank (A, B, C), expected fee or close date, site address, put on hold with a reason ("waiting for Dashain"), or a contact's new phone. Use `update_opportunity` or `update_contact`.
    - **A comment for the team** (`add_comment`) only if the person wants teammates told something; the client never sees it.

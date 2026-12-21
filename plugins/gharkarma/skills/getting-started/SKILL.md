@@ -8,11 +8,12 @@ description: Use right after GharKarma is installed or connected, when someone a
 
 1. Call `whoami`. It says who is signed in, their roles, what they can do through this app, and today's date in Kathmandu.
 2. Greet them by first name and say in two or three short lines what they can do, from what `whoami` allows. Only mention what they actually have:
-   - Their day: overdue follow-ups, today's and the week ahead.
+   - Their day: overdue follow-ups and tasks, today's and the week ahead.
+   - Planning: plan the day, add tasks or give them to colleagues, tick them off, move what won't fit.
    - Clients and deals: look up a person or an opportunity, add a new enquiry, log a call or meeting, plan the next follow-up, move a stage.
    - Property desk: properties for sale, what needs attention, buyers a property fits, a property's value, a public link to send a client, sharing with partner agents.
 3. If they connected with read-only access, say that they can look things up but nothing can be changed until they reconnect with "Read and make changes".
-4. Offer three starter questions that fit their access, for example "What's on my day today?", "Show me Hari Karki's opportunity", "What needs attention on the property desk?".
+4. Offer three starter questions that fit their access, for example "What's on my day today?", "Plan my day", "Show me Hari Karki's opportunity", "What needs attention on the property desk?".
 
 ## How GharKarma works
 
@@ -27,6 +28,7 @@ Words the team uses:
 - **Stage**: where an opportunity is on the pipeline. The usual stages are New, Qualified, Consultation, Proposal, Won and Lost, but admins can rename them, so use the names the tools return. Roughly: New is just in; Qualified means budget, timing, land and who decides are known and it is worth pursuing; Consultation means a meeting or site visit happened; Proposal means a proposal or quote was sent. Won needs the agreed fee and date. Lost needs a reason from a fixed list.
 - **Rank**: A (hot), B or C. Chase A first.
 - **Follow-up**: something planned on an opportunity by a date (call, meeting, message, site visit). An open opportunity with no follow-up planned is "nobody is chasing it", which the team wants to avoid.
+- **Planner**: each person's list of tasks and follow-ups by day, the same in the portal and here. A **task** is about a project or one of three areas: Accounts, Office or Personal (only its owner sees a personal one). Only whoever gave a task and whoever does it see an area task.
 - **Interaction**: something that already happened (a call, meeting, message or site visit), logged on the opportunity.
 - **Comment**: the team's internal discussion on an opportunity. Clients never see it.
 - **Property desk**: the real-estate side. A **seller** is a Real-Estate opportunity for someone who wants to sell, with one property. A **buyer** is a Real-Estate opportunity for someone who wants to buy, with a wish list. A buyer stays **not confirmed** until staff verify the budget in the portal; only confirmed buyers get matches shown to listers and new-match alerts.

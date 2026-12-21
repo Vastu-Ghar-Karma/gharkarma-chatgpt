@@ -66,6 +66,15 @@
             "draft_inbox_reply"
           ],
           "expected_behavior": "Reads Sita's conversation, drafts a short reply in her language style, and after the person confirms puts it in the person's own reply box in the GharKarma inbox. Says plainly that nothing was sent and gives the link to send it from the portal."
+        },
+        {
+          "description": "Plan the day",
+          "prompt": "Plan my day and move what won't fit to tomorrow.",
+          "tools_triggered": [
+            "my_plan",
+            "move_plan_items"
+          ],
+          "expected_behavior": "Lists the person's tasks and follow-ups for today and what is overdue, proposes an order with times and what to move, and moves the agreed items to tomorrow only after the person says yes."
         }
       ],
       "negative": [
