@@ -2,13 +2,14 @@
 
 The GharKarma plugin: your day's follow-ups, clients and opportunities,
 properties for sale and the buyers they fit, and draft replies to clients in
-the inbox, from a chat in ChatGPT or Claude. It signs in with your GharKarma
-login and can do only what that login allows.
+the inbox, from a chat in ChatGPT or Claude. People with Accounts access can
+also look up the company's cashflow and record entries in it. It signs in with
+your GharKarma login and can do only what that login allows.
 
 ## Before you connect
 
-GharKarma holds client names, phone numbers and messages. Turn off model
-training first, so your chats with GharKarma aren't used to train the AI:
+GharKarma holds client names, phone numbers and messages, and the company's own
+accounts. Turn off model training first, so your chats with GharKarma aren't used to train the AI:
 
 - ChatGPT: **Settings › Data controls**, turn off **Improve the model for everyone**.
 - Claude: **Settings › Privacy**, turn off **Help improve Claude**.
