@@ -13,7 +13,7 @@ apps (ChatGPT and Claude)".
 | `.claude-plugin/plugin.json` | The manifest Claude reads (claude.ai, the desktop app, Cowork and Claude Code): name, version, description and directory links. Skills and `.mcp.json` load from their default places. |
 | `.mcp.json` | The MCP server, read by both apps; each finds how to sign in from the server itself (OAuth discovery). |
 | `submission/review.json` | The 8 positive and 3 negative test cases for a directory review. |
-| `skills/*/SKILL.md` | Workflows: getting started (with how GharKarma works), daily brief, new enquiry, after a client call, weekly pipeline review, list a property, market a property, find a home for a buyer, reply to a client, plan my day, keep the accounts, find a muhurta. Between them they use every tool. |
+| `skills/*/SKILL.md` | Workflows: getting started (with how GharKarma works), daily brief, new enquiry, after a client call, weekly pipeline review, list a property, market a property, find a home for a buyer, reply to a client, plan my day, catch me up, chase every deal, hand over work, check on the team, keep the accounts, find a muhurta. Between them they use every tool. Six `*-playbook` skills (sales, inbox, property desk, projects and site, accounts, manager) say what each job looks at first and what may be done without asking. A playbook never limits what a person may do: permissions are set in the portal only. |
 | `assets/` | Logo (light and dark) and the composer icon, made from `admin-portal/public/gk-logo*.webp`. |
 
 `.agents/plugins/marketplace.json` (ChatGPT and Codex) and `.claude-plugin/marketplace.json`
@@ -51,6 +51,8 @@ Claude:
   reports it), and goes through Anthropic's review.
 
 ## Changing it
+
+This text is public: write by role, and use made-up names and amounts in examples, never a colleague's or a client's.
 
 Tools change on the server and ChatGPT picks them up by itself. A change to
 anything in this folder (text, skills, logos) needs `version` in `.codex-plugin/plugin.json`

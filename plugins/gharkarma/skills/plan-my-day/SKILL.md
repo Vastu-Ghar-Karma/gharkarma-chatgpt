@@ -14,7 +14,7 @@ Goal: the person's Planner says what they will really do and when, with nothing 
    - Put overdue rank A follow-ups and urgent tasks first.
    - Fit the rest around them, about 6 to 8 things in a day. Say plainly what will not fit, and suggest a day for it.
    - Suggest a day for anything with no date that has been waiting.
-3. **Ask** "Shall I move these?" and wait for a yes. Then call `move_plan_items` once per new day (up to 25 items each), and report what moved and anything that could not, with the Planner link.
+3. **Ask** "Shall I move these?" and wait for a yes. Then call `move_plan_items` once per new day (up to 200 items each), and report what moved and anything that could not, with the Planner link.
 
 ## Adding and giving tasks
 
