@@ -14,6 +14,13 @@ accounts. Turn off model training first, so your chats with GharKarma aren't use
 - ChatGPT: **Settings › Data controls**, turn off **Improve the model for everyone**.
 - Claude: **Settings › Privacy**, turn off **Help improve Claude**.
 
+## Say what you do
+
+Start with "I'm in sales, what should I start with?" There is a playbook for
+sales, the inbox, the property desk, projects and site, accounts, and running
+the team. Each knows what to look at first. You can use several, and none limits
+what you may do: that is set in the GharKarma portal.
+
 ## Install in ChatGPT
 
 1. In ChatGPT, open **Plugins**, then **Add › Add a marketplace**.

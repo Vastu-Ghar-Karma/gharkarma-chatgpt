@@ -1,6 +1,6 @@
 ---
 name: reply-to-a-client
-description: Use when someone asks who is waiting in the inbox, what a client said on WhatsApp or another inbox channel, or wants a reply or note drafted for a client conversation in GharKarma, such as "who's waiting for me?", "what did Sita ask?" or "draft a reply with Saturday's site-visit times".
+description: Use when someone asks who is waiting in the inbox, what a client said on WhatsApp or another inbox channel, or wants a reply or note drafted for a client conversation in GharKarma, or a first message or check-in written to a contact, such as "who's waiting for me?", "what did Sita ask?", "draft a reply with Saturday's site-visit times" or "write Hari a hello on WhatsApp".
 ---
 # Reply to a client
 
@@ -14,6 +14,21 @@ Goal: a reply in GharKarma's voice is waiting in the person's reply box in the G
 4. **Draft** the reply in the chat first, and say where it will go: "I'll put this in your reply box for Sita Sharma (WhatsApp). Nothing will be sent."
 5. After yes, call `draft_inbox_reply`. Give the link it returns and repeat in one line that the person must open it, check it and press Send.
 6. Offer the follow-on, if it fits: "Want me to log this on the opportunity and plan a follow-up?" (see after-a-client-call).
+
+## Writing first, or when there is no conversation
+
+For a first hello, a check-in, or when the inbox tools say the inbox is not switched on:
+
+1. Find the contact (`search`) and read their opportunity if the message depends on it.
+2. Show the draft in the chat and ask. After yes, call `draft_message`. It puts the message in the person's reply box when GharKarma has an open WhatsApp conversation with the client; otherwise it returns `send_link`, which opens the person's own WhatsApp (or email, with `by: email`) with the message filled in.
+3. Give the link and say: "Open this, check it and press Send." Nothing has been sent, and you cannot see whether it was.
+4. When they say they sent it, offer to record it (`log_interaction`, kind `message`) and plan the next step.
+
+One message to one person at a time. Don't prepare the same message for a list of clients.
+
+## Giving a conversation to a colleague
+
+"Let Bikash answer Sita": `assign_conversation` with the conversation's number and the colleague's name (`me` to take it yourself). The bot stops answering it, and the client is told nothing. Say who will have it before you do it. If the colleague should know something, write a staff-only note first (`draft_inbox_reply`, `kind: note`).
 
 ## How to write the reply
 

@@ -31,10 +31,10 @@ Goal: a short, honest picture of the pipeline that ends in a few specific action
 **Hot deals**: Hari Karki (Proposal, follow-up Tue), …
 **Gone rotten (3)**: Sita Rai (Qualified, no reply since 2 Dec), …
 
-Then two or three suggested actions, each specific: "Plan follow-ups for the 4 nobody is chasing, starting with Ram Thapa (rank A)". Offer to plan those follow-ups; do it only after they say yes, using the after-a-client-call skill.
+Then two or three suggested actions, each specific: "Plan follow-ups for the 4 nobody is chasing, starting with Ram Thapa (rank A)". Offer to plan those follow-ups; do it only after they say yes, using the chase-every-deal skill.
 
 ## Don't
 
 - Don't compute percentages from tiny numbers ("100% win rate" from 1 of 1).
-- Don't blame people; the review is about deals, not staff.
+- Don't blame people; the review is about deals, not staff. For who has what and who is behind, use the check-on-the-team skill.
 - Don't change ranks, stages or follow-ups in this skill without being asked.
