@@ -13,6 +13,16 @@ The plugin can be installed without being connected, or a sign-in can stop half 
 3. If the sign-in page timed out or showed an error, close it and press Connect again: each try starts fresh, and half a sign-in leaves nothing behind.
 4. When they say it is done, call `whoami` again. If it still fails, ask them to start a new chat, because an open chat may not see a new connection. After that, it is a question for the person who looks after GharKarma.
 
+## If a tool a guide names is missing
+
+GharKarma gains new tools from time to time, and an app that was connected earlier can keep its old list. If a guide names a tool that is not in the list (such as `what_changed`), don't say it can't be done. Say in one line that GharKarma has been updated and the app needs a refresh, then:
+
+- In ChatGPT: Settings, Apps, GharKarma, **Refresh**, then a new chat.
+- In Claude: Settings, Connectors, GharKarma, the three-dot menu, **Refresh tools list**, then a new chat.
+- If the tool is still missing, disconnect GharKarma and connect it again. Nothing saved in GharKarma is lost.
+
+Meanwhile, do what can be done with the tools that are there.
+
 ## First run
 
 1. Call `whoami`. It says who is signed in, their roles, what they can do through this app, and today's date in Kathmandu.

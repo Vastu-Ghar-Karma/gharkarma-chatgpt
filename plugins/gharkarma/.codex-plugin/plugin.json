@@ -1,6 +1,6 @@
 {
   "name": "gharkarma",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Work in GharKarma's CRM and property desk from chat: your day's follow-ups, opportunities, contacts, properties for sale and the buyers they fit.",
   "author": {
     "name": "GharKarma",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "GharKarma",
     "shortDescription": "CRM and property desk",
-    "longDescription": "GharKarma for its staff and partners: ask what is on your day, look up a client or an opportunity, log a call and plan the next step, list a property someone wants to sell, and find the properties that fit a buyer. Everything happens as you, with the access your GharKarma login already has, and the app asks before it changes anything.",
+    "longDescription": "GharKarma for its staff: ask what is on your day, look up a client or an opportunity, log a call and plan the next step, list a property someone wants to sell, and find the properties that fit a buyer. Everything happens as you, with the access your GharKarma login already has, and the app asks before it changes anything.",
     "developerName": "GharKarma",
     "category": "Business & Operations",
     "capabilities": [
