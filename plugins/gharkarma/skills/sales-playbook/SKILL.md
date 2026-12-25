@@ -10,7 +10,7 @@ description: Use when someone says they work in sales, handle leads or clients, 
 
 1. **What changed.** Call `what_changed`. New enquiries and work given to the person come first: an enquiry from today or yesterday with no call logged is the most urgent thing on the list.
 2. **Deals with no follow-up.** `list_opportunities` with `mine: true` and `needs_follow_up: true`.
-3. **Overdue follow-ups.** `my_day`, rank A (hot) deals first, then the oldest.
+3. **Overdue follow-ups.** `my_day`, rank A (hot) deals first, then the oldest. A deal whose only follow-up is overdue is in both lists: name it once, under overdue.
 4. Give one short list in that order, at most about eight items, each with the client, what to do and why now. End with the first one to do, and offer to help: read the deal, or write the message.
 
 ## During the day
