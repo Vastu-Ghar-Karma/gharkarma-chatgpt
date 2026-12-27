@@ -14,7 +14,7 @@ The goal is a brief someone can act on in two minutes, with the most important c
 4. If `whoami` (or an earlier answer) shows property access, also call `needs_attention` for the property desk's to-do list: drafts and what each lacks, owners due a call to confirm the property is still for sale, and new buyer matches nobody has decided on.
 5. If `inbox_conversations` is available, call it (their own conversations) for clients waiting on a reply: conversations whose last activity is recent and that the person is handling. Name them; do not read every one.
 6. If one item clearly matters most and the reason is not obvious from `my_day`, call `get_opportunity` on that one only, to say why (stage, rank, what was said last time). Do not open every opportunity.
-7. Write the brief (format below), then end with one suggested next step and an offer: "Tell me how it went and I'll log it."
+7. Write the brief (format below), then end with one suggested next step and an offer: "Tell me how it went and I'll log it." If five or more are overdue, offer instead to clear them together: many are calls already made and never ticked off (the clear-my-follow-ups skill).
 
 ## How to order things
 
@@ -55,7 +55,7 @@ When asked for an end-of-day summary, lead with what is still open from today (d
 
 ## Don't
 
-- Don't mark anything done, reschedule or log calls in this skill. Use the after-a-client-call skill for follow-ups and the plan-my-day skill for tasks, and ask first.
+- Don't mark anything done, reschedule or log calls in this skill. Use the after-a-client-call skill for one follow-up, the clear-my-follow-ups skill for many, and the plan-my-day skill for tasks, and ask first.
 - Don't list every field of every follow-up. The brief is for scanning.
 - Don't guess why something is overdue.
 
