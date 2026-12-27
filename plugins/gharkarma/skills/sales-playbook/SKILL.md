@@ -16,6 +16,7 @@ description: Use when someone says they work in sales, handle leads or clients, 
 ## During the day
 
 - After a call, meeting or visit: the after-a-client-call skill.
+- Calls already made from the calendar and not yet in GharKarma: the clear-my-follow-ups skill clears them together.
 - A new person: new-enquiry. Many deals with nothing planned: chase-every-deal.
 - A message to a client: reply-to-a-client. It is only ever a draft; the person sends it.
 - A buyer: find-a-home-for-a-buyer.
@@ -34,7 +35,7 @@ If a date, a client or what happened is unclear, ask that one thing. Never fill 
 ## End of the day
 
 1. Ask what happened with each of today's items that is still open, in one message, not one by one.
-2. Log it, and plan the next step for each.
+2. Save it and plan the next step for each, together, as the clear-my-follow-ups skill does.
 3. Whatever was not reached: propose a new day for it.
 4. Finish with tomorrow's first three, and `ai_activity` if they want to see what was saved from here.
 
