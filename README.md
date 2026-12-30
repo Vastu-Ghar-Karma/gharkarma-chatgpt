@@ -21,31 +21,46 @@ sales, the inbox, the property desk, projects and site, accounts, and running
 the team. Each knows what to look at first. You can use several, and none limits
 what you may do: that is set in the GharKarma portal.
 
-## Install in ChatGPT
-
-1. In ChatGPT, open **Plugins**, then **Add › Add a marketplace**.
-2. Enter `Vastu-Ghar-Karma/gharkarma-chatgpt`.
-3. Find **GharKarma** in the list and press **Install**.
-4. A GharKarma page opens: sign in, choose "Read only" or "Read and make
-   changes", and press **Connect**.
-5. Ask something like "What's on my day today?"
-
 ## Install in Claude
 
-In claude.ai or the Claude desktop app (chat and Cowork):
+Claude gets the full plugin: the connection to GharKarma and the work guides.
+Do this once on a computer, and it works in Claude on your phone too.
 
-1. Open **Plugins** (or **Customize › Plugins**), then **Add › Add marketplace**.
-2. Enter `Vastu-Ghar-Karma/gharkarma-chatgpt`.
-3. Find **GharKarma** and press **Add**.
-4. On the plugin's page, under **Connectors**, connect **gharkarma**. A
-   GharKarma page opens: sign in, choose the access, and press **Connect**.
-5. Ask something like "What's on my day today?"
+1. Open the [Plugins page in Claude](https://claude.ai/customize/plugins).
+2. Click **Add › Add marketplace**, paste `Vastu-Ghar-Karma/gharkarma-chatgpt`
+   and confirm.
+3. Open **GharKarma** in the list and click **Add**.
+4. On GharKarma's page, find **Connectors** and click **Connect** next to
+   **gharkarma**. A GharKarma page opens: sign in, choose "Read only" or "Read
+   and make changes", and click **Connect**.
+5. In a new chat, ask "What's on my day today?"
+
+On a Claude Team or Enterprise plan, an owner may have to add it first.
 
 In Claude Code:
 
 ```
 /plugin install gharkarma --marketplace Vastu-Ghar-Karma/gharkarma-chatgpt
 ```
+
+## Add GharKarma in ChatGPT
+
+A personal ChatGPT account can't add this plugin on the web, so it adds the
+connection by hand. It gets the same tools, without the work guides.
+
+1. On a computer, open the [Plugins page in ChatGPT](https://chatgpt.com/plugins).
+2. Click **Add › Add custom MCP server**.
+3. Name: `GharKarma`. Server URL: `https://mcp.gharkarma.com/mcp`.
+   Authentication: **OAuth**.
+4. Tick **I understand and want to continue**, then click **Create as a plugin**.
+   If ChatGPT then shows **Install** or **Connect**, click it.
+5. A GharKarma page opens: sign in, choose the access, and click **Connect**.
+6. In a new chat, type `@GharKarma` and ask "What's on my day today?"
+
+On a ChatGPT Business or Enterprise plan, an admin adds the plugin for everyone:
+**Admin console › Plugins › Add › Import marketplace**, with
+`https://github.com/Vastu-Ghar-Karma/gharkarma-chatgpt`. ChatGPT may mark it
+**Desktop only**; then it runs in the ChatGPT desktop app, not on the web.
 
 Disconnect any time from Profile › Connected apps in the GharKarma portal.
 
