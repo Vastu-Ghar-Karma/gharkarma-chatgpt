@@ -17,7 +17,7 @@ Goal: the right colleague has the work, knows what it is about, and nothing fall
 | Have a colleague answer a client in the inbox | `assign_conversation` |
 | Only tell a colleague something about a deal | `add_comment` with `notify` |
 
-The colleague is notified each time. If two names match, ask which one.
+The colleague is notified each time. If two names match, ask which one. On a project that agrees its tasks, a task given to a colleague waits for their yes (`waits_for`): say it was proposed, not that it is theirs.
 
 ## Giving a whole deal
 

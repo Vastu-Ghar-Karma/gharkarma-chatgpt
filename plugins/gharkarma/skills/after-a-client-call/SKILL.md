@@ -12,6 +12,7 @@ Goal: what happened is on record in the person's words, the planned follow-up it
 2. **Read it.** Call `get_opportunity` for its stage, rank, planned follow-ups, recent activities and the team's latest comments. Use them: if a follow-up "Call about revised plan" is planned and the person just called about the revised plan, that follow-up is the one to complete.
 3. **Propose** everything you will record in one short list and ask "Shall I save this?":
    - **The interaction** (`log_interaction`): kind (call, meeting, message, site_visit or other), a one-line summary, the details in their words, and when if not just now.
+   - **An offer or an answer to one.** If a price or proposal was given to the client, `record_offer`: the amount, what it includes, how it is paid, what changed since the last offer, and a follow-up in 3 days unless they say otherwise. If the client answered an offer, `record_client_reply`: what they said, the price they asked for if they named one, and their own words. Never work out an amount the person did not say. `get_opportunity` shows the negotiation so far; do not record the same offer or answer twice, and when the whole talk was about the offer, leave out `log_interaction`.
    - **The follow-up it answers** (`complete_follow_up`): mark it done with the outcome. If it will not happen at all, cancel it. If it is still to do but later, reschedule it instead (`reschedule_follow_up`).
    - **The next step** (`add_follow_up`): what and when. If the person did not say when, suggest a date from what was said ("he'll decide after Tihar" → the first working day after Tihar) and ask. Never leave an open opportunity without a next step unless the person says so. If a colleague will do it ("Anita will call him back"), pass their name as `for`; they are notified. The follow-up shows in the doer's Planner.
    - **A stage change**, only if what happened moved the deal (see below). Never move a stage the person did not mention without asking.
@@ -27,7 +28,7 @@ The usual pipeline is New → Qualified → Consultation → Proposal → Won, w
 - **Qualified**: we know the budget, timing, whether they have land and who decides, and it is worth pursuing.
 - **Consultation**: a consultation meeting or site visit has happened.
 - **Proposal**: a proposal or fee quote has been sent.
-- **Won**: they agreed. Needs the agreed fee in NPR and the agreement date. Ask for both if missing; never invent them.
+- **Won**: they agreed. Needs the agreed fee in NPR and the agreement date. Ask for both if missing; never invent them. Ask too what closed it (`won_reason`): it is how the firm learns what works.
 - **Lost**: needs a reason from the managed list. The usual reasons are Budget, Not ready yet, No land yet, Chose another firm, No response, Not a fit for our services and Other; sellers also have Withdrawn, Sold by owner, Sold by another agent, Sold elsewhere and Price not agreed. Put the client's own words in `loss_note`. "Not ready yet" with a date in mind is often better as on hold plus a follow-up than lost: offer that.
 
 If `move_stage` returns warnings, show them and set `confirm` only after the person agrees.
