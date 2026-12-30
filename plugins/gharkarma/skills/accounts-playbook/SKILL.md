@@ -11,6 +11,7 @@ description: Use when someone says they do the accounts, the books or payments a
 1. **What changed.** Call `what_changed`.
 2. **Balances.** `account_balances`. Ask if they match the bank and the cash box. A difference usually means something has not been recorded.
 3. **What experts are owed.** `owed_to_experts`: `owed_finished` first, since that work is done, then `owed_ongoing`. Say how long since they were last paid. `proposed` is not owed yet.
+   Then **what clients owe**: `payments_due` lists client payments that have fallen due, the longest overdue first. Name the ones with `nobody_chasing` and offer a follow-up on the opportunity for each.
 4. **Not recorded yet.** Take the newest entries from `list_cashflow`, say the day of the last one, and ask what came in or went out since. You can't see the bank, so ask; never guess.
 5. Accounts tasks due (`my_plan` with `area: "accounts"`): VAT, bills, rent.
 
