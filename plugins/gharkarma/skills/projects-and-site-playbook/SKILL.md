@@ -15,9 +15,11 @@ description: Use when someone says they run projects, design work, construction 
 - on any project: tasks, a comment to the team (`comment_on_project`), what the client has to decide or answered (`save_client_decision`), a change the client asked for (`save_client_change`), new stages (`add_stages`), a stage's progress, checklist and owner (`update_stage`), dates (`move_project_date`, or `ask_for_new_date` for someone who may not move them), the project's status (`update_project`) and who is on it (`set_project_people`);
 - on a site: the day's diary as a draft (`write_site_diary`), a snag (`raise_snag`), a request for an inspection (`ask_for_inspection`) and a request for material (`ask_for_material`).
 
-**Only after a yes:** approving a stage sent for review (`approve_stage`), approving or sending back a diary (`check_site_diary`), closing or reopening a snag (`close_snag`), a payment a client made (`record_client_payment`) and deleting a project (`delete_project`). The first call saves nothing and tells you what to read back; read it to the person and call again with `confirm` only when they say yes.
+**Only after a yes:** approving a stage sent for review (`approve_stage`), approving or sending back a diary (`check_site_diary`), closing or reopening a snag (`close_snag`), a payment a client made (`record_client_payment`), voiding a wrong receipt (`void_client_payment`), deciding an inspection (`decide_inspection`: ask the person about each checklist point first) and deleting a project (`delete_project`). The first call saves nothing and tells you what to read back; read it to the person and call again with `confirm` only when they say yes.
 
-**Only in the portal:** deciding an inspection, who was on site and the photographs of a diary and sending it, marking a snag fixed, attendance, stock and bills. Say so in one line and give the project's link. Don't open the portal in a browser to do it.
+**Everything else** (variations, contractors' bills, purchases, stock, attendance): look it up with `find_portal_actions`, read it with `portal_read`, and do it with `portal_action` after reading it back and getting a yes.
+
+**Only in the portal:** who was on site and the photographs of a diary and sending it (photographs cannot be sent from here), and marking a snag fixed (it needs a photograph). Say so in one line and give the project's link. Don't open the portal in a browser to do it.
 
 ## Start of the day
 
